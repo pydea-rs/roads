@@ -1,0 +1,17 @@
+#i	Here i am in this fucking road; Just walking and walking and walking; It never ends you know.
+#i	- Knock, Knock, Yo are so Fucked.
+#i	Here comes an another choice; Again! Arghhhhhh. There is a path at my right side.
+#i What should I do Now ?
+#i	- Knock, Knock, you'll be fucked.
+	@chc whichwayatstart 10
+#i	1 Keep going forward
+#i	2 Turn to right
+	@slct05
+#i	It just repeats. Always and never ending. Wish it could just shut the fuck up! Where the fuck im going huh? Where the fuck is this fucking nowhere?! I'm losing it. With each step  I feel more pain. I look to the road and take each step. After a few step I face something that i never faced in this few weeks...
+#i	- How many days I havent seen one ? I ask myself
+	I see a :
+	@chc whichwayatstart
+#i	1 A man
+#i	2 A dog
+	in my forward. 
+	@slct05
