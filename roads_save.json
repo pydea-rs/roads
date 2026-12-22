@@ -1,0 +1,12 @@
+{
+  "decisions": [
+    {
+      "label": "which_way",
+      "value": 1
+    },
+    {
+      "label": "what_i_see",
+      "value": 2
+    }
+  ]
+}

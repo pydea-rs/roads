@@ -1,17 +1,34 @@
+## Roads - Episode 1, Chapter 1
+## #i = indent ('- ...' is dialogue) | @chc <label> <seconds> starts a choice,
+## @slct resolves it | @when label=value ... @endwhen shows text only for
+## that choice | @label name / @goto name jump around.
 #i	Here i am in this fucking road; Just walking and walking and walking; It never ends you know.
 #i	- Knock, Knock, Yo are so Fucked.
 #i	Here comes an another choice; Again! Arghhhhhh. There is a path at my right side.
 #i What should I do Now ?
 #i	- Knock, Knock, you'll be fucked.
-	@chc whichwayatstart 10
+@chc which_way 5
 #i	1 Keep going forward
 #i	2 Turn to right
-	@slct05
+@slct
+@when which_way=1
+#i	I keep going forward. Same road, same side. It fucking figures.
+@endwhen
+@when which_way=2
+#i	So I turn to the right. Same road, different side. It fucking figures.
+@endwhen
 #i	It just repeats. Always and never ending. Wish it could just shut the fuck up! Where the fuck im going huh? Where the fuck is this fucking nowhere?! I'm losing it. With each step  I feel more pain. I look to the road and take each step. After a few step I face something that i never faced in this few weeks...
 #i	- How many days I havent seen one ? I ask myself
-	I see a :
-	@chc whichwayatstart
+#i	I see a :
+@chc what_i_see 5
 #i	1 A man
 #i	2 A dog
-	in my forward. 
-	@slct05
+@slct
+@when what_i_see=1
+#i	in my forward. A man, standing still, staring at me like he knows this road too.
+#i	- You took your time getting here, he says.
+@endwhen
+@when what_i_see=2
+#i	in my forward. A dog, sitting in the middle of the road, staring at me like it knows this road too.
+#i	- Woof, it says. Or maybe I'm losing it.
+@endwhen
